@@ -1,0 +1,14 @@
+# This repository contains only public documentation and reviewed screenshots.
+*
+!/.gitignore
+!/README.md
+!/COPYRIGHT.md
+!/docs/
+!/docs/*.md
+!/docs/images/
+!/docs/images/home.png
+!/docs/images/projects.png
+!/docs/images/detail.png
+!/docs/images/education.png
+!/docs/images/youtube.png
+!/docs/images/icon.png
