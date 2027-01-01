@@ -6,21 +6,29 @@ I built this app to put the work behind each entry on my CV within a few taps. A
 
 **[Explore the public Web CV](https://wytagnes0701.github.io/portfolio-web/)** · [Screen tour](docs/TOUR.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
+## App preview
+
+### Portfolio
+
 <p align="center">
-  <img src="docs/images/home.png" width="29%" alt="Home with a lavender Portfolio card on squared paper">
-  &nbsp;
-  <img src="docs/images/projects.png" width="29%" alt="Project list with thumbnails and a filter action in the top right">
-  &nbsp;
-  <img src="docs/images/detail.png" width="29%" alt="AURALBOOK project showing the product image, dates, role and skills">
+  <img src="docs/images/home.png" width="29%" alt="Home with the Portfolio card">
+  <img src="docs/images/projects.png" width="29%" alt="Lykos listed first above SoePay and PayServer">
+  <img src="docs/images/detail.png" width="29%" alt="Lykos project details with the December 2026 date, independent developer role and technologies">
 </p>
 
-<p align="center"><em>Choose a section, find a project and inspect the work.</em></p>
+<p align="center"><em>Home → Project list → Project details for <a href="https://github.com/wytagnes0701/lykos">Lykos</a>, my latest personal project.</em></p>
 
-## A project in three taps
+### Experience & content
 
-From **Home**, open **Portfolio** and choose **AURALBOOK (Android)**. The detail page explains my role in developing and maintaining ear-training apps for several music exam boards. Tap the gallery icon to see more of the product.
+<p align="center">
+  <img src="docs/images/experience.png" width="29%" alt="Working Experience with the Fintech tab open and three roles at Spectra Technologies">
+  <img src="docs/images/education.png" width="29%" alt="Education timeline with university qualifications and dates">
+  <img src="docs/images/youtube.png" width="29%" alt="Ting’s Japan travel channel with profile, channel statistics and topics">
+</p>
 
-For a broader view, filter projects by year and type, swipe through work experience and education, or browse travel videos by topic. The [screen tour](docs/TOUR.md) shows how the notebook layout changes across sections.
+<p align="center"><em>Working Experience · Education · YouTube</em></p>
+
+From **Home**, tap **Portfolio** and select **Lykos (macOS)** to see my role, the technologies I used and a gallery of the app. The [screen tour](docs/TOUR.md) also covers career milestones, education and my Japan travel channel.
 
 ## Engineering highlights
 
