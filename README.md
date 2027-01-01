@@ -13,7 +13,7 @@ I built this app to put the work behind each entry on my CV within a few taps. A
 <p align="center">
   <img src="docs/images/home.png" width="29%" alt="Home with the Portfolio card">
   <img src="docs/images/projects.png" width="29%" alt="Lykos listed first above SoePay and PayServer">
-  <img src="docs/images/detail.png" width="29%" alt="Lykos project details with the December 2026 date, independent developer role and technologies">
+  <img src="docs/images/detail.png" width="29%" alt="Lykos project details with a muted video demonstrating Mac menu bar monitoring and controls for pause, sound and full screen">
 </p>
 
 <p align="center"><em>Home → Project list → Project details for <a href="https://github.com/wytagnes0701/lykos">Lykos</a>, my latest personal project.</em></p>
@@ -28,7 +28,7 @@ I built this app to put the work behind each entry on my CV within a few taps. A
 
 <p align="center"><em>Working Experience · Education · YouTube</em></p>
 
-From **Home**, tap **Portfolio** and select **Lykos (macOS)** to see my role, the technologies I used and a gallery of the app. The [screen tour](docs/TOUR.md) also covers career milestones, education and my Japan travel channel.
+From **Home**, tap **Portfolio** and select **Lykos (macOS)**. A 50-second video loops silently above my role and the technologies I used. [Watch the Lykos tour online](https://wytagnes0701.github.io/lykos/). The [screen tour](docs/TOUR.md) also covers career milestones, education and my Japan travel channel.
 
 ## Engineering highlights
 

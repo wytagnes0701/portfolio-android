@@ -11,12 +11,12 @@ The home screen works like an index. Swipe between **Portfolio**, **Working Exp*
   &nbsp;
   <img src="images/projects.png" width="29%" alt="Lykos at the top of the project list above SoePay and PayServer">
   &nbsp;
-  <img src="images/detail.png" width="29%" alt="Lykos detail page with the Clean screen, project description and technology icons">
+  <img src="images/detail.png" width="29%" alt="Lykos video showing Mac menu bar monitoring above the project description and technology icons">
 </p>
 
 **Finding a project.** Select **2026** and either **Software Development** or **Agentic Coding** to find Lykos. Removing one filter keeps the other active. Reset restores the full collection.
 
-**Reading the details.** The [Lykos](https://github.com/wytagnes0701/lykos) page shows the macOS utility I built in December 2026. Open the gallery to compare the Clean screen with the Dry-Run report. The information button explains the skill icons, and the share action captures the visible screen.
+**Reading the details.** The [Lykos](https://github.com/wytagnes0701/lykos) page shows the macOS utility I built in December 2026. The [50-second tour](https://wytagnes0701.github.io/lykos/) starts muted and loops in place of the gallery. Tap the video to pause or resume, the speaker to turn on sound, or the full-screen button to watch in landscape. Playback pauses when you scroll past the video or leave the page.
 
 ## Experience, education and travel videos
 
